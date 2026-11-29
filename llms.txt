@@ -50,3 +50,4 @@
 - Wuhiufan WeCom Vault Parser — $1.99 — https://1088766-sketch.github.io/wuhiufan-skills/skills/wecom-vault-parser.html — Gumroad: https://wuhiufan.gumroad.com/l/wuhiufan-wecom-vault-parser
 - Wuhiufan WeCom Operations — $1.99 — https://1088766-sketch.github.io/wuhiufan-skills/skills/wecom-operations.html — Gumroad: https://wuhiufan.gumroad.com/l/wuhiufan-wecom-operations
 - Wuhiufan Mac WeChat Dual Open — $1.99 — https://1088766-sketch.github.io/wuhiufan-skills/skills/mac-wechat-dual-open.html — Gumroad: https://wuhiufan.gumroad.com/l/wuhiufan-mac-wechat-dual-open
+- Wuhiufan MP Article Exporter — $1.99 — https://1088766-sketch.github.io/wuhiufan-skills/skills/mp-article-exporter.html — Gumroad: https://wuhiufan.gumroad.com/l/wuhiufan-mp-article-exporter
